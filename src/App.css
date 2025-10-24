@@ -1,0 +1,19 @@
+.red {
+  color: red;
+}
+
+.green {
+  color: green;
+}
+
+.blue {
+  color: blue;
+}
+
+.sky,
+.scImgClass {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  box-shadow: 10px 5px 5px rgb(202, 202, 202);
+}
